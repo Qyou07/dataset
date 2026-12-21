@@ -1,0 +1,14 @@
+(base) PS E:\机器视觉\缺陷检测任务测试\dataset\dataset> python test.py --input "E:\机器视觉\缺陷检测任务测试\dataset\dataset\input\test\test_images" --output-img output/val/images --output-xml output/val/xml 
+[50/360] crazing_300.jpg: 1 个目标
+[100/360] inclusion_253.jpg: 1 个目标
+[150/360] patches_241.jpg: 1 个目标
+[200/360] pitted_surface_224.jpg: 1 个目标
+[250/360] rolled-in_scale_198.jpg: 2 个目标
+[300/360] scratches_125.jpg: 2 个目标
+[350/360] scratches_76.jpg: 1 个目标
+[360/360] scratches_98.jpg: 1 个目标
+============================================================
+完成: 共处理 360 张图片, 检出 759 个目标框, 用时 4.6s
+类别统计: crazing=93, inclusion=211, patches=149, pitted_surface=64, rolled-in_scale=118, scratches=124
+结果图片目录: E:\机器视觉\缺陷检测任务测试\dataset\dataset\output\val\images
+结果 XML 目录: E:\机器视觉\缺陷检测任务测试\dataset\dataset\output\val\xml
