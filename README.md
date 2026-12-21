@@ -1,4 +1,4 @@
-目标缺陷检测任务：
+机器视觉——目标缺陷检测任务：
 1.详细请见dataset文件夹，此只简述README.md中未详述的内容
 2.使用方法：
   （1）.终端输入——python test.py --input "(输入目录)" --output-img "(输出目录)" --output-xml "(输出目录)"
