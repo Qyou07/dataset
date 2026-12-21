@@ -1,0 +1,9 @@
+# 本机已测试版本（Windows 11, Python 3.14.6, CUDA 12.8, RTX 5070 Ti Laptop）
+# 仅运行 test.py 推理：torch / torchvision / ultralytics / numpy / opencv-python / pillow
+numpy>=2.0
+opencv-python>=4.10
+pillow>=11.0
+torch>=2.7
+torchvision>=0.22
+ultralytics>=8.3
+matplotlib>=3.8
